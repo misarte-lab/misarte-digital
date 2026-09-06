@@ -648,3 +648,9 @@ body.splash-active {
   line-height: 1;
   white-space: nowrap;
 }
+.hero .eyebrow {
+  margin-top: 22px;
+}
+.hero .brand-mark {
+  margin-bottom: 6px;
+}
