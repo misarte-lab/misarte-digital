@@ -19,13 +19,22 @@ assistente pessoal dela para apresentações e agenda.
 4. **Organizar a agenda** — registrar convites, datas, locais e contatos;
    lembrar prazos e preparar cada apresentação com antecedência.
 
-## Pontos a decidir amanhã
+## Decisões (17/12/2026)
 
-- Idioma das apresentações (espanhol? outras línguas cooficiais?).
-- Como ela vai falar com o agente: WhatsApp, Telegram, e-mail, áudio.
-- Onde gerar as apresentações: Google Slides, Canva, Gamma, PowerPoint.
-- Agenda: Google Agenda dela ou outra ferramenta.
-- Ferramenta para montar o agente (n8n ou outra).
+- **Idioma:** espanhol. Montar como os demais agentes, já pensando em
+  adaptar depois para o mercado brasileiro (mais adiante).
+- **Objetivo imediato:** agente funcionando de ponta a ponta para uma
+  **demo ao vivo, frente a frente** com ela.
+- **Canal:** Telegram. Entramos, pedimos o que for necessário e ele
+  entrega pronto para revisar.
+- **Controle por texto e por voz** (mensagens de áudio no Telegram).
+- A ferramenta que ela usa hoje não importa para a demo: montamos a
+  nossa versão completa primeiro.
+
+## Ainda a definir
+
+- Onde gerar as apresentações (Google Slides, Gamma, Canva...).
+- Agenda usada na demo (sugestão: uma conta Google só para demonstração).
 - Público-alvo típico das palestras (faixa etária, temas recorrentes).
 
 ## Pendência ligada
