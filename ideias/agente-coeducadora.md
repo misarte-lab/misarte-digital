@@ -30,10 +30,21 @@ assistente pessoal dela para apresentações e agenda.
 - **Controle por texto e por voz** (mensagens de áudio no Telegram).
 - A ferramenta que ela usa hoje não importa para a demo: montamos a
   nossa versão completa primeiro.
+- **Apresentações no Gamma** (visual mais caprichado para mostrar a
+  alunos e público). Canva grátis não permite gerar apresentações
+  automaticamente; dá para exportar do Gamma e ajustar no Canva à mão.
+- **Perguntas antes de começar algo novo:** faixa etária do público
+  (obrigatória), e o que mais for preciso para cada apresentação.
+- **Memória:** o agente vai conhecendo ela — como gosta de trabalhar,
+  branding (cores, fontes, logo, tom), preferências — e aplica isso em
+  cada nova apresentação.
+- **Meta:** facilitar a vida dela e que ela saia satisfeita com cada
+  apresentação preparada.
 
 ## Ainda a definir
 
-- Onde gerar as apresentações (Google Slides, Gamma, Canva...).
+- Plano do Gamma que libera a API (conferir antes de montar).
+- Lista final de perguntas iniciais (além da faixa etária).
 - Agenda usada na demo (sugestão: uma conta Google só para demonstração).
 - Público-alvo típico das palestras (faixa etária, temas recorrentes).
 
